@@ -1,1 +1,24 @@
 Hola 
+
+PARA HACER :
+
+-Inicializar el repositorio
+
+-Agregar un archivo  
+
+-Hacer git status
+
+-Hacer su primer commit 
+
+-git init   ---> Para inicializar el repositorio
+-git status  ---> Para ver el estado del repositorio y sus archivos
+-git add .  ---> Para agregar los archivos al repositorio
+-git commit -m "......."  ---> Para hacer el commit (siempre ser descriptivo)
+
+
+COMANDOS PARA CONFIGURAR :
+git config --global user.name "Nombre de ustedes"
+git config --global user.email "su@email.com"
+
+
+git --version
